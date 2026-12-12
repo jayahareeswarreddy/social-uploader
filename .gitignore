@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.attempts/
+# logins live in ~/.social-uploader, but just in case:
+*client_secret*.json
+*token*.json
+instagram.json
+linkedin.json
+.env
